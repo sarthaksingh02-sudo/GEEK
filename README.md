@@ -198,9 +198,9 @@ Open your browser and navigate to the interactive API docs:
 - No external storage of transcripts
 
 ## 👨‍💻 Author
+**Disha Rawat**  
 **Sarthak Singh**  
-B.Tech CSE (AI & ML)  
-Financial AI Research Enthusiast
-
+**Samarth Singh**  
+**DVS Saketh**
 ## 📄 License
 MIT License (or update as applicable)
